@@ -17,6 +17,7 @@ I'm a PhD student in Machine Learning at MBZUAI in Abu Dhabi, advised by [Prof. 
 
 <p>
 <b>News</b><br>
+<b>Dec 2026</b> &nbsp;<i>Clinically Admissible Counterfactual Decoding for Hallucination-Robust Medical Vision–Language Models</i> published in Medical Image Analysis<br>
 <b>Nov 2026</b> &nbsp;<i>Disagreement, Diversity, and Difficulty in Heterogeneous Multi-Agent Language Models</i> accepted to EACL 2027 (Findings)<br>
 <b>Oct 2026</b> &nbsp;<i>LENS</i> at <a href="https://aclanthology.org/2026.emnlp-main.88/">EMNLP 2026</a> (Main Conference), Budapest<br>
 <b>Sep 2026</b> &nbsp;Four papers at MICCAI 2026, Strasbourg, and one at ECCV 2026, Malmö<br>
@@ -42,6 +43,9 @@ One line of work in four projects, each growing out of the one before it ([overv
 - **Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA**  
   **Abhijit Das**\*, Dwarikanath Mahapatra\*, Manish Pandey, Joy Dhar, Sudipta Roy, Zongyuan Ge, Behzad Bozorgtabar, Imran Razzak  
   <sub>ECCV 2026</sub> · [paper](https://link.springer.com/chapter/10.1007/978-3-032-37335-9_23)
+- **Clinically Admissible Counterfactual Decoding for Hallucination-Robust Medical Vision–Language Models**  
+  **Abhijit Das**\*, Dwarikanath Mahapatra\*, Sudipta Roy, Behzad Bozorgtabar, Imran Razzak, Mauricio Reyes  
+  <sub>Medical Image Analysis 2026</sub> · [paper](https://www.sciencedirect.com/science/article/pii/S1361841526004809)
 - **Disagreement, Diversity, and Difficulty in Heterogeneous Multi-Agent Language Models**  
   **Abhijit Das**\*, Ebad Shabbir\*, Rafiq Ali, Dwarikanath Mahapatra, Imran Razzak, Abdalla Swikir  
   <sub>EACL 2027 (Findings), to appear</sub>
