@@ -17,7 +17,7 @@ I'm a PhD student in Machine Learning at MBZUAI in Abu Dhabi, advised by [Prof. 
 
 <p>
 <b>News</b><br>
-<b>Dec 2026</b> &nbsp;Three papers accepted to ICLR 2027: <i>ShiftWM</i>, <i>Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</i> and <i>ENGRAM</i><br>
+<b>Dec 2026</b> &nbsp;<b>Three papers</b> accepted to ICLR 2027: <i>ShiftWM</i>, <i>Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</i> and <i>ENGRAM</i><br>
 <b>Dec 2026</b> &nbsp;<i>Clinically Admissible Counterfactual Decoding for Hallucination-Robust Medical Vision–Language Models</i> published in Medical Image Analysis<br>
 <b>Nov 2026</b> &nbsp;<i>Disagreement, Diversity, and Difficulty in Heterogeneous Multi-Agent Language Models</i> accepted to EACL 2027 (Findings)<br>
 <b>Oct 2026</b> &nbsp;<i>LENS</i> at <a href="https://aclanthology.org/2026.emnlp-main.88/">EMNLP 2026</a> (Main Conference), Budapest<br>
