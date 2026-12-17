@@ -17,6 +17,7 @@ I'm a PhD student in Machine Learning at MBZUAI in Abu Dhabi, advised by [Prof. 
 
 <p>
 <b>News</b><br>
+<b>Dec 2026</b> &nbsp;Three papers accepted to ICLR 2027: <i>ShiftWM</i>, <i>Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models</i> and <i>ENGRAM</i><br>
 <b>Dec 2026</b> &nbsp;<i>Clinically Admissible Counterfactual Decoding for Hallucination-Robust Medical Vision–Language Models</i> published in Medical Image Analysis<br>
 <b>Nov 2026</b> &nbsp;<i>Disagreement, Diversity, and Difficulty in Heterogeneous Multi-Agent Language Models</i> accepted to EACL 2027 (Findings)<br>
 <b>Oct 2026</b> &nbsp;<i>LENS</i> at <a href="https://aclanthology.org/2026.emnlp-main.88/">EMNLP 2026</a> (Main Conference), Budapest<br>
@@ -37,6 +38,12 @@ One line of work in four projects, each growing out of the one before it ([overv
 
 \* marks equal contribution. Full list with figures: [publications](https://aj-das-research.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=L3Rf6kkAAAAJ&hl=en)
 
+- **ShiftWM: World Models that Move What They Saw**  
+  **Abhijit Das**, Kshitij Mishra, Imran Razzak  
+  <sub>ICLR 2027, to appear</sub>
+- **Steerable but Not Readable: Fixation Heads in Medical Vision-Language Models**  
+  **Abhijit Das**, Utathya Aich, Behzad Bozorgtabar, Dwarikanath Mahapatra, Imran Razzak  
+  <sub>ICLR 2027, to appear</sub>
 - **LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision–Language Models**  
   **Abhijit Das**\*, Dwarikanath Mahapatra\*, Sudipta Roy, Behzad Bozorgtabar, Imran Razzak  
   <sub>EMNLP 2026 (Main Conference)</sub> · [paper](https://aclanthology.org/2026.emnlp-main.88/)
