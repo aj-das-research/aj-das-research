@@ -13,7 +13,7 @@ PhD Student in Machine Learning at MBZUAI
   <a href="mailto:abhijit.das@mbzuai.ac.ae"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a PhD student in Machine Learning at MBZUAI in Abu Dhabi, advised by [Prof. Imran Razzak](https://scholar.google.com/citations?user=GlXI4N8AAAAJ&hl=en) and [Prof. Nils Lukas](https://nilslukas.github.io/). I work on **grounding, reliability and provenance** in medical vision-language models and multi-agent systems. I collaborate with [Prof. Pranav Rajpurkar](https://www.pranavrajpurkar.com/) at Harvard Medical School and [Prof. Zongwei Zhou](https://www.zongweiz.com/) at Johns Hopkins University, and I co-founded [MedOS Limited](https://aj-das-research.github.io/startup/), a startup building AI for clinical workflows.
+I'm a PhD student in Machine Learning at MBZUAI in Abu Dhabi, advised by [Prof. Imran Razzak](https://scholar.google.com/citations?user=GlXI4N8AAAAJ&hl=en) and [Prof. Nils Lukas](https://nilslukas.github.io/). I work on **grounding, reliability and provenance** in medical vision-language models and multi-agent systems, and on **world models**. I collaborate with [Prof. Pranav Rajpurkar](https://www.pranavrajpurkar.com/) at Harvard Medical School and [Prof. Zongwei Zhou](https://www.zongweiz.com/) at Johns Hopkins University, and I co-founded [MedOS Limited](https://aj-das-research.github.io/startup/), a startup building AI for clinical workflows.
 
 <p>
 <b>News</b><br>
